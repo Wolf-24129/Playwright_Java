@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="playwright-java-allure">
+  <test name="smoke">
+        <classes>
+            <class name="tests.Home.Module.HomePageTest" />
+            <class name="tests.Login.Module.LoginPageTest" />
+            <class name="tests.Login.Module.GoogleDotComTest" />
+            <class name="tests.Code.oneday" />
+        </classes>
+  </test>
+
+
+    <!--
+      Browser-specific suites reuse tests that already exist in this repo.
+      If you add real Playwright tests, register them here.
+    -->
+    <test name="chromium">
+        <parameter name="browser" value="chromium"/>
+        <classes>
+            <class name="tests.Home.Module.HomePageTest" />
+            <class name="tests.Login.Module.LoginPageTest" />
+        </classes>
+    </test>
+
+    <test name="firefox">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="tests.Home.Module.HomePageTest" />
+            <class name="tests.Login.Module.LoginPageTest" />
+        </classes>
+    </test>
+
+    <test name="webkit">
+        <parameter name="browser" value="webkit"/>
+        <classes>
+            <class name="tests.Home.Module.HomePageTest" />
+            <class name="tests.Login.Module.LoginPageTest" />
+        </classes>
+    </test>
+
+
+</suite>
+
+
